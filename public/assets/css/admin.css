@@ -1,0 +1,479 @@
+/*****************************LOGIN PAGE******************************************************************/
+.login-body {
+    margin: 0%;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    background-color: #f3edec;
+}
+.login-container {
+  width: 430px;
+  height: 500px;
+  padding: 60px 35px 35px 35px;
+  background-color: #f3edec;
+  border-radius: 40px;
+  box-shadow: 13px 13px 20px #d1cccb, -13px -13px 20px #fff;
+}
+@media (max-width: 500px) {
+  .login-container{
+    width: 360px;
+  }
+}
+.login-logo img{
+  width: 100px;
+  filter: drop-shadow(0px 0px 2px #5f5f5f) drop-shadow(0px 0px 5px #f3edec) drop-shadow(5px 5px 5px #afa8a7) drop-shadow(-5px -5px 5px #fff);
+}
+.login-logo{
+  width: 100px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.login-container input{
+  border: none;
+  outline: none;
+  background: none;
+  padding: 15px 10px 15px 15px;
+  width: 100%;
+}
+.log-email, .log-pswrd{
+  margin-bottom: 30px;
+  box-shadow: inset 8px 8px 8px #d1cdcb, inset -8px -8px 8px #fff;
+  border-radius: 25px;
+  display: flex;
+}
+.log-email img, .log-pswrd img{
+  height: 22px;
+  margin: auto 10px auto 25px;
+}
+.log-loginbtn{
+  outline: none;
+  border: none;
+  cursor: pointer;
+  height: 50px;
+  text-align: center;
+  border-radius: 30px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  background-color: orangered;
+  box-shadow: 3px 3px 8px #818181, -3px -3px 8px #fff;
+  transition: all 0.5s;
+}
+.log-loginbtn:hover{
+  background-color: orange;
+  color: black;
+}
+.log-loginbtn:active{
+  background-color: orange !important;
+  color: black;
+  box-shadow: inset 3px 3px 8px #818181, inset -3px -3px 8px #fff;
+}
+/*****************************LOGIN PAGE END******************************************************************/
+
+/**************************FOR THE FOCUS REMOVAL FROM THE LOGIN***************************************************************/
+/* General reset for all input elements */
+input, textarea, select {
+  -webkit-appearance: none; /* Remove default styling in WebKit browsers */
+  -moz-appearance: none;    /* Remove default styling in Firefox */
+  appearance: none;         /* Remove default styling in all browsers */
+}
+
+/* Chrome/Safari autofill fix */
+input:-webkit-autofill {
+  background-color: transparent !important;
+  color: #555 !important;  /* Ensure text remains visible */
+  box-shadow: 0 0 0px 1000px transparent inset !important;  /* Remove background shadow */
+  transition: background-color 5000s ease-in-out 0s; /* Prevent the background color from flashing */
+}
+
+input:-webkit-autofill:focus {
+  background-color: transparent !important;
+  color: #555 !important;
+  box-shadow: 0 0 0px 1000px transparent inset !important;  /* Ensures focus doesn't override autofill styling */
+}
+
+/* Firefox autofill fix */
+input:-moz-placeholder-shown {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Prevent autofill on focused fields */
+input:-webkit-autofill:focus {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Firefox fix for autofill input */
+input:-moz-autofill {
+  background-color: transparent !important;
+  color: #555 !important;
+  box-shadow: none !important;
+}
+/**************************************************************************/
+/***********************************FOR ALL PAGE STYLING*************************************************************/
+:root {
+      --sidebar-width: 250px;
+      --header-height: 60px;
+      --primary-color: rgb(46, 7, 0);
+      --secondary-color: orangered;
+      --accent-color: rgb(255, 34, 0);
+      --text-light: #ecf0f1;
+      --border-color: #bdc3c7;
+    }
+
+/* Header Styles */
+.admin-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--header-height);
+  background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-shadow: 0 2px 10px rgb(0, 0, 0);
+  z-index: 1000;
+}
+
+.brand-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sidebar-toggle {
+  background: none;
+  border: none;
+  color: var(--text-light);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.sidebar-toggle:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+  font-family: cursive;
+}
+
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.welcome-text {
+  font-weight: bold;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.logout-btn {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: var(--text-light);
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logout-btn:hover {
+  background: rgba(255,255,255,0.2);
+  color: var(--text-light);
+  text-decoration: none;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  width: var(--sidebar-width);
+  height: calc(100vh - var(--header-height));
+  background: white;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 999;
+  overflow-y: auto;
+}
+
+.sidebar.active {
+  transform: translateX(0);
+}
+
+.sidebar-nav {
+  padding: 20px 0;
+}
+
+.nav-item {
+  margin: 0;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 25px;
+  color: var(--primary-color);
+  text-decoration: none;
+  border-left: 3px solid transparent;
+  transition: all 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+  background-color: #f8f9fa;
+  border-left-color: var(--accent-color);
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.nav-link i {
+  width: 20px;
+  text-align: center;
+}
+
+/* Main Content */
+.main-content {
+  margin-top: var(--header-height);
+  margin-left: 0;
+  padding: 30px;
+  min-height: calc(100vh - var(--header-height));
+  transition: margin-left 0.3s ease;
+}
+
+.main-content.shifted {
+  margin-left: var(--sidebar-width);
+}
+
+/* Overlay for mobile */
+.sidebar-overlay {
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  width: 100%;
+  height: calc(100vh - var(--header-height));
+  background: rgba(0,0,0,0.5);
+  z-index: 998;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s;
+}
+
+.sidebar-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Page Title */
+.page-title {
+  color: var(--primary-color);
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* Table Enhancements */
+.table-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+.table-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
+
+.table {
+  margin: 0;
+}
+
+.table thead th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid var(--border-color);
+  color: var(--primary-color);
+  font-weight: 600;
+  padding: 15px;
+}
+
+.table tbody td {
+  padding: 15px;
+  vertical-align: middle;
+}
+
+.btn-danger {
+  background-color: #e74c3c;
+  border-color: #e74c3c;
+}
+
+.btn-danger:hover {
+  background-color: #c0392b;
+  border-color: #c0392b;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .user-section {
+    gap: 10px;
+  }
+
+  .welcome-text {
+    display: none;
+  }
+
+  .main-content {
+    padding: 20px 15px;
+  }
+
+  .brand-name {
+    font-size: 1.2rem;
+  }
+
+  .sidebar {
+    width: 280px;
+  }
+}
+
+@media (min-width: 992px) {
+  .sidebar {
+    transform: translateX(0);
+  }
+
+  .main-content {
+    margin-left: var(--sidebar-width);
+  }
+
+  .sidebar-toggle {
+    display: none;
+  }
+
+  .sidebar-overlay {
+    display: none;
+  }
+}
+
+/***********************************FOR ALL PAGE STYLING END*************************************************************/
+
+/*********************************PRODUCTS**********************************************/
+.thumbnail-upload-container {
+  border: 2px dashed #dee2e6;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  transition: border-color 0.3s ease;
+}
+    
+.thumbnail-upload-container:hover {
+  border-color: var(--accent-color);
+  background: #f0f8ff;
+}
+
+.thumbnail-upload-container.drag-over {
+  border-color: #28a745;
+  background-color: #f8f9fa;
+}
+
+#thumbnailPreview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.thumbnail-preview-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+}
+
+.thumbnail-preview-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.thumbnail-filename {
+  font-size: 12px;
+  color: #6c757d;
+  text-align: center;
+  word-break: break-all;
+  max-width: 80px;
+  margin-bottom: 5px;
+}
+
+.remove-thumb {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 12px;
+  line-height: 1;
+  padding: 0;
+}
+
+#thumbnailCount {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: var(--accent-color);
+  font-weight: 500;
+}
+
+.upload-instructions {
+  color: #6c757d;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.upload-instructions i {
+  color: orangered;
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 10px;
+}
+/**************************************PRODUCTS END*************************************************/
+
+/****************************************CONTACTS**************************************************/
+#contactsTable td.message-cell {
+  max-width: 400px;           /* or whatever fits your layout */
+  white-space: pre-wrap;      /* preserve user linebreaks */
+  word-wrap: break-word;      /* break really long words/URLs */
+  overflow: hidden;
+  text-overflow: ellipsis;    /* adds “…” for clipped text */
+}
+/****************************************CONTACTS END**************************************************/

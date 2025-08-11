@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Dashboard | Kondaji Chivda</title>
+  <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background: linear-gradient(135deg, rgb(46, 7, 0) 0%, orangered 100%);
+      min-height: 100vh;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Header Styles */
+    .admin-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 60px;
+      background: linear-gradient(135deg, orangered, rgb(46, 7, 0));
+      color: #ecf0f1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      box-shadow: 0 2px 10px rgb(0, 0, 0);
+      z-index: 1000;
+    }
+
+    .brand-section {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand-name {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 0;
+      font-family: cursive;
+    }
+
+    .user-section {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .welcome-text {
+      font-size: 0.9rem;
+      color: var(--text-light);
+      font-weight: bold;
+    }
+
+    .logout-btn {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #ecf0f1;
+      padding: 8px 16px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: all 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logout-btn:hover {
+      background: rgba(255,255,255,0.2);
+      color: #ecf0f1;
+      text-decoration: none;
+    }
+
+    .dashboard-container {
+      padding: 3rem 0;
+      margin-top: 50px;
+    }
+
+    .welcome-section {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .welcome-title {
+      color: white;
+      font-size: 2.5rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+    }
+
+    .welcome-subtitle {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 1.2rem;
+    }
+
+    .nav-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nav-card {
+      background: rgb(230, 230, 230);
+      border-radius: 15px;
+      padding: 2rem;
+      text-align: center;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 8px 8px 10px rgb(190, 51, 0), -8px -8px 10px rgb(46, 7, 0);
+    }
+
+    .nav-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .nav-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: var(--card-color);
+    }
+
+    .nav-card.users {
+      --card-color: #3498db;
+    }
+
+    .nav-card.products {
+      --card-color: #2ecc71;
+    }
+
+    .nav-card.orders {
+      --card-color: #f39c12;
+    }
+
+    .nav-card.reviews {
+      --card-color: #9b59b6;
+    }
+
+    .nav-card.distributors {
+      --card-color: #e67e22;
+    }
+
+    .nav-card.contacts {
+      --card-color: #1abc9c;
+    }
+
+    .card-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: var(--card-color);
+    }
+
+    .card-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #2c3e50;
+    }
+
+    .card-description {
+      color: #7f8c8d;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 768px) {
+      .welcome-title {
+        font-size: 2rem;
+      }
+      
+      .nav-cards {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+      
+      .nav-card {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="admin-header">
+    <div class="brand-section">
+      <h1 class="brand-name">Kondaji Admin</h1>
+    </div>
+    <div class="user-section">
+      <span class="welcome-text" id="welcomeAdmin"></span>
+      <a href="/admin/logout" class="logout-btn">
+        <i class="fas fa-sign-out-alt"></i>
+        Logout
+      </a>
+    </div>
+  </header>
+
+  <!-- Dashboard Content -->
+  <div class="dashboard-container">
+    <div class="container">
+      <!-- Welcome Section -->
+      <div class="welcome-section">
+        <h1 class="welcome-title">Admin Control Center</h1>
+        <p class="welcome-subtitle">Manage your business with ease and efficiency</p>
+      </div>
+
+      <!-- Navigation Cards -->
+      <div class="nav-cards">
+        <a href="users.html" class="nav-card users">
+          <div class="card-icon">👥</div>
+          <h3 class="card-title">User Management</h3>
+          <p class="card-description">View, edit, and manage all registered users. Monitor user activity and handle account requests.</p>
+        </a>
+
+        <a href="products.html" class="nav-card products">
+          <div class="card-icon">📦</div>
+          <h3 class="card-title">Product Catalog</h3>
+          <p class="card-description">Add new products, update inventory, manage pricing, and organize your chivda varieties.</p>
+        </a>
+
+        <a href="orders.html" class="nav-card orders">
+          <div class="card-icon">🛒</div>
+          <h3 class="card-title">Order Processing</h3>
+          <p class="card-description">Track orders, update delivery status, and manage the entire order fulfillment process.</p>
+        </a>
+
+        <a href="reviews.html" class="nav-card reviews">
+          <div class="card-icon">⭐</div>
+          <h3 class="card-title">Customer Reviews</h3>
+          <p class="card-description">Monitor customer feedback, respond to reviews, and maintain quality standards.</p>
+        </a>
+
+        <a href="distributors.html" class="nav-card distributors">
+          <div class="card-icon">🚚</div>
+          <h3 class="card-title">Distributor Network</h3>
+          <p class="card-description">Manage distributor partnerships, track performance, and expand your reach.</p>
+        </a>
+
+        <a href="contacts.html" class="nav-card contacts">
+          <div class="card-icon">📞</div>
+          <h3 class="card-title">Contact Inquiries</h3>
+          <p class="card-description">Handle customer inquiries, support requests, and maintain communication records.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/admin/admin.js"></script>
+</body>
+</html>

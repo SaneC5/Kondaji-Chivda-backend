@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kondaji Chivda - Checkout</title>
+
+    <!-- libraries CSS -->
+    <link rel="stylesheet" href="assets/icon/flaticon_restics.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/splide/splide.min.css">
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/vendor/slim-select/slimselect.css">
+    <link rel="stylesheet" href="assets/vendor/animate-wow/animate.min.css">
+
+    <!-- custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- ─── FAVICONS ─────────────────────────────────────────── -->
+    <!-- Favicon base -->
+    <link rel="icon" href="favicons/favicon.ico">
+    <!-- PNG Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
+
+    <!-- Web Manifest -->
+    <link rel="manifest" href="favicons/site.webmanifest">
+    <!--SWEET ALERT-->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- SIDEBAR SECTION START -->
+    <div class="ul-sidebar">
+        <!-- header -->
+        <div class="ul-sidebar-header">
+            <div class="ul-sidebar-header-logo">
+                <a href="index.html">
+                    <img src="assets/img/kondaji-logo.png" alt="logo" class="logo">
+                </a>
+            </div>
+            <!-- sidebar closer -->
+            <button class="ul-sidebar-closer"><i class="flaticon-close"></i></button>
+        </div>
+
+        <div class="ul-sidebar-header-nav-wrapper d-block d-lg-none"></div>
+
+
+        <!-- sidebar footer -->
+        <div class="ul-sidebar-footer">
+            <span class="ul-sidebar-footer-title">Follow us</span>
+
+            <div class="ul-sidebar-footer-social">
+                <a href="https://www.facebook.com/share/16FFp5aGfH/?mibextid=wwXIfr"><i class="flaticon-facebook"></i></a>
+                <a href="https://www.instagram.com/kondaji_chivda_nashik?igsh=MTd6aWVkdnR0OHByeQ=="><i class="flaticon-instagram"></i></a>
+                <a href="https://x.com/KondajiChiwada/status/970579325752930304"><i class="flaticon-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/kondaji-chivda-437a4751/"><i class="flaticon-linkedin-big-logo"></i></a>
+                <a href="http://www.youtube.com/@VikramWavre"><i class="flaticon-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+    <!-- SIDEBAR SECTION END -->
+
+    <!-- SEARCH MODAL SECTION START -->
+    <div class="ul-search-form-wrapper flex-grow-1 flex-shrink-0">
+        <button class="ul-search-closer"><i class="flaticon-close"></i></button>
+
+        <form action="#" class="ul-search-form">
+            <div class="ul-search-form-right">
+                <input type="search" name="search" id="ul-search" placeholder="Search Here">
+                <button type="submit"><span class="icon"><i class="flaticon-search"></i></span></button>
+            </div>
+        </form>
+    </div>
+    <!-- SEARCH MODAL SECTION END -->
+
+    <!-- HEADER SECTION START -->
+    <header class="ul-header">
+        <div class="header-top-bg-wrapper">
+            <div class="ul-header-top">
+                <div class="ul-header-container">
+                    <div class="ul-header-top-left">
+                        <div class="ul-header-contact-infos">
+                            <span class="ul-header-contact-info"><i class="flaticon-location-pin colored"></i>Nashik, Maharashtra-01</span>
+                        </div>
+                    </div>
+
+                    <div class="ul-header-top-right">
+
+                        <div class="ul-header-socials">
+                            <!-- <span class="socials-title">Follow us: </span> -->
+                            <div class="links">
+                                <a href="https://www.facebook.com/share/16FFp5aGfH/?mibextid=wwXIfr"><i class="flaticon-facebook"></i></a>
+                                <a href="https://www.instagram.com/kondaji_chivda_nashik?igsh=MTd6aWVkdnR0OHByeQ=="><i class="flaticon-instagram"></i></a>
+                                <a href="https://x.com/KondajiChiwada/status/970579325752930304"><i class="flaticon-twitter"></i></a>
+                                <a href="https://www.linkedin.com/in/kondaji-chivda-437a4751/"><i class="flaticon-linkedin-big-logo"></i></a>
+                                <a href="http://www.youtube.com/@VikramWavre"><i class="flaticon-youtube"></i></a>
+                            </div>
+                        </div>
+
+                        <div id="auth-section" class="ul-header-auth-options">
+                            <a href="/auth/google?prompt=select_account"><i class="flaticon-user-2"></i> Login</a>
+                        </div>
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-bottom-bg-wrapper to-be-sticky">
+            <div class="ul-header-bottom">
+                <div class="ul-header-bottom-wrapper ul-header-container">
+                    <div class="logo-container">
+                        <a href="index.html" class="d-inline-block"><img src="assets/img/kondaji-logo.png" alt="logo" class="logo"></a>
+                    </div>
+
+                    <!-- header nav -->
+                    <div class="ul-header-nav-wrapper">
+                        <div class="to-go-to-sidebar-in-mobile">
+                            <nav class="ul-header-nav">
+                                <a href="index.html" class="nav-link">Home</a>
+                                <a href="about.html" class="nav-link">About</a>
+                                <div class="has-sub-menu">
+                                    <a role="button">Shop</a>
+
+                                    <div class="ul-header-submenu">
+                                        <ul>
+                                            <li><a href="shop-locator.html">Shop Locator</a></li>
+                                            <li><a href="cart.html">Cart</a></li>
+                                            <li><a href="checkout.html">Checkout</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <a href="products.html" class="nav-link">Products</a>
+                                <a href="blog.html" class="nav-link">Blogs</a>
+
+                                <a href="contact.html" class="nav-link">Contact</a>
+                            </nav>
+                        </div>
+                    </div>
+
+                    <!-- actions -->
+                    <div class="ul-header-actions">
+                        <button class="ul-header-search-opener"><i class="flaticon-search"></i></button>
+                        <a href="cart.html" class="position-relative"><button><i class="flaticon-grocery-store"></i></button><span class="cart-count position-absolute top-0 start-100 translate-middle badge rounded-circle" style="font-size: 10px; background-color: orangered;">0</span></a>
+                        <a href="products.html" class="ul-btn d-sm-inline-flex d-none"><span>Shop now </span><i class="flaticon-right"></i></a>
+                        <button class="ul-header-sidebar-opener d-lg-none d-inline-flex"><i class="flaticon-menu"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- HEADER SECTION END -->
+
+
+    <main>
+        <!-- BREADCRUMB SECTION START -->
+        <div class="ul-breadcrumb">
+            <div class="wow animate__fadeInUp">
+                <h2 class="ul-breadcrumb-title">Checkout Page</h2>
+                <div class="ul-breadcrumb-nav">
+                    <a href="index.html">Home</a>
+                    <span class="separator">/</span>
+                    <span class="current-page">Checkout Page</span>
+                </div>
+            </div>
+        </div>
+        <!-- BREADCRUMB SECTION END -->
+
+
+        <!-- Confirmation Box (hidden until after placing order) -->
+            <div id="orderConfirmationBox" class="d-none" style="display: flex; flex-wrap: wrap; justify-content: center; margin: 20px;"></div>
+
+        <!-- CHECKOUT SECTION START -->
+        <div class="ul-container ul-section-spacing">
+            <h3 class="ul-checkout-title">Billing Details</h3>
+            <form action="#" class="ul-checkout-form" style="border: 2px solid #9d9d9d; padding: 20px; border-radius: 8px;">
+                <div class="row ul-bs-row row-cols-2 row-cols-xxs-1">
+                    <!-- left side / checkout form -->
+                    <div class="col">
+                        <div class="row row-cols-lg-2 row-cols-1 ul-bs-row">
+                            <!--add a simple “Label” field: -->
+                            <div class="form-group">
+                                <label for="addressLabel">Address Label*</label>
+                                <input id="addressLabel" placeholder="Home / Work" required>
+                            </div>
+                            <!-- full name -->
+                            <div class="form-group">
+                                <label for="fullname">Full Name*</label>
+                                <input type="text" name="fullname" id="fullname" placeholder="Enter Your Full Name" required>
+                            </div>
+
+                            <!-- mobile number -->
+                            <div class="form-group">
+                                <label for="mobile">Mobile Number*</label>
+                                <input type="tel" name="mobile" id="mobile" placeholder="Enter Your Mobile Number" pattern="[0-9]{10}" required>
+                            </div>
+
+                            <!-- flat/building -->
+                            <div class="form-group">
+                                <label for="flat">Flat, House no., Building*</label>
+                                <input type="text" name="flat" id="flat" placeholder="Flat, House no., Building" required>
+                            </div>
+
+                            <!-- area/street -->
+                            <div class="form-group">
+                                <label for="area">Area/Street/Village*</label>
+                                <input type="text" name="area" id="area" placeholder="Area, Street, Village" required>
+                            </div>
+
+                            <!-- landmark -->
+                            <div class="form-group">
+                                <label for="landmark">Landmark*</label>
+                                <input type="text" name="landmark" id="landmark" placeholder="Nearby Landmark Eg. Near Apolo Hosp." required>
+                            </div>
+
+                            <!-- pincode -->
+                            <div class="form-group">
+                               <label for="pincode">Pincode*</label>
+                               <input type="text" name="pincode" id="pincode" placeholder="Enter Your Pincode" pattern="[0-9]{6}" required>
+                            </div>
+                            
+                            <!-- town/city -->
+                            <div class="form-group">
+                                <label for="city">Town/City*</label>
+                                <input type="text" name="city" id="city" placeholder="Enter Your Town or City" required>
+                            </div>
+
+                            <!-- state -->
+                            <div class="form-group ul-checkout-state-wrapper">
+                                <label for="ul-checkout-state">State*</label>
+                                <select name="state" id="ul-checkout-state" required>
+                                    <option value="" disabled selected>Select State</option>
+                                    <option>Andhra Pradesh</option>
+                                    <option>Arunachal Pradesh</option>
+                                    <option>Assam</option>
+                                    <option>Bihar</option>
+                                    <option>Chhattisgarh</option>
+                                    <option>Goa</option>
+                                    <option>Gujarat</option>
+                                    <option>Haryana</option>
+                                    <option>Himachal Pradesh</option>
+                                    <option>Jharkhand</option>
+                                    <option>Karnataka</option>
+                                    <option>Kerala</option>
+                                    <option>Madhya Pradesh</option>
+                                    <option>Maharashtra</option>
+                                    <option>Manipur</option>
+                                    <option>Meghalaya</option>
+                                    <option>Mizoram</option>
+                                    <option>Nagaland</option>
+                                    <option>Odisha</option>
+                                    <option>Punjab</option>
+                                    <option>Rajasthan</option>
+                                    <option>Sikkim</option>
+                                    <option>Tamil Nadu</option>
+                                    <option>Telangana</option>
+                                    <option>Tripura</option>
+                                    <option>Uttar Pradesh</option>
+                                    <option>Uttarakhand</option>
+                                    <option>West Bengal</option>
+                                    <option>Andaman and Nicobar Islands</option>
+                                    <option>Chandigarh</option>
+                                    <option>Dadra and Nagar Haveli and Daman and Diu</option>
+                                    <option>Delhi</option>
+                                    <option>Jammu and Kashmir</option>
+                                    <option>Ladakh</option>
+                                    <option>Lakshadweep</option>
+                                    <option>Puducherry</option>
+                                </select>
+                            </div>
+
+                            <!-- country -->
+                            <div class="form-group ul-checkout-country-wrapper">
+                                <label for="ul-checkout-country">Country*</label>
+                                <select name="country" id="ul-checkout-country" required>
+                                    <option value="India" selected>India</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button" id="saveAddressBtn" class="my-4" style="width: 100%;">Save Address</button>
+                    </div>
+                    
+
+
+                    <!-- right side / different address -->
+                    <div class="col my-auto">
+                        
+                        <div class="ul-checkout-payment-methods">
+                            <!-- Saved Addresses -->
+                            <h5>Choose a Saved Address</h5>
+                            <div id="addressList"><!-- JS will render your <label><input …> items here --></div>
+                        </div>
+                    </div>
+                </div>
+                
+            </form>
+
+            
+
+
+            <!-- bill summary -->
+            <div class="row ul-bs-row row-cols-2 row-cols-xxs-1" style="border: 2px solid #9d9d9d;border-radius: 8px; margin: 30px 0px;">
+                <div class="ul-checkout-bill-summary my-2 w-100">
+                    <h4 class="ul-checkout-bill-summary-title">Your Order</h4>
+
+                    <div>
+                        
+                        <div class="ul-checkout-bill-summary-body pb-0">
+                            <table class="table">
+                                <thead>
+                                <tr><th>Product</th><th>Qty</th><th>Price</th><th>Subtotal</th></tr>
+                                </thead>
+                                <tbody id="checkoutCartBody"><!-- filled by JS --></tbody>
+                            </table>
+                        </div>
+
+                        <div class="ul-checkout-bill-summary-footer ul-checkout-bill-summary-header">
+                            <span class="left">Total</span>
+                            <span class="right" id="checkoutTotal">₹0.00</span>
+                        </div>
+                        <hr>
+                        <div class="py-4" style="text-align: center;">
+                            <h6>🚚Get your order delivered in just 1-2 working days!</h6>
+                            <h6>💵Cash on Delivery (COD) only</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button type="button" id="placeOrderBtn" class="ul-checkout-form-btn w-100">Place Your Order <i class="flaticon-grocery-store"></i></button>
+        </div>
+        <!-- CHECKOUT SECTION END -->
+    </main>
+
+    <!-- FOOTER SECTION START -->
+    <footer class="ul-footer">
+        <div class="ul-footer-top">
+            <div class="ul-container">
+                <div class="ul-footer-top-wrapper wow animate__fadeInUp">
+                    <div class="ul-footer-about">
+                        <a href="index.html"><img src="assets/img/kondaji-logo.png" alt="logo" style="width: 100px;"></a>
+                        <p class="ul-footer-about-txt">Experience the legacy of traditional Maharashtrian snacks crafted with authentic taste and quality ingredients.<br>Trusted since 1985.<br>Handcrafted with love in Nashik.</p>
+                        <div class="ul-footer-socials">
+                            <a href="https://www.facebook.com/share/16FFp5aGfH/?mibextid=wwXIfr"><i class="flaticon-facebook"></i></a>
+                            <a href="https://www.instagram.com/kondaji_chivda_nashik?igsh=MTd6aWVkdnR0OHByeQ=="><i class="flaticon-instagram"></i></a>
+                            <a href="https://x.com/KondajiChiwada/status/970579325752930304"><i class="flaticon-twitter"></i></a>
+                            <a href="https://www.linkedin.com/in/kondaji-chivda-437a4751/"><i class="flaticon-linkedin-big-logo"></i></a>
+                            <a href="http://www.youtube.com/@VikramWavre"><i class="flaticon-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="ul-footer-widget">
+                        <h3 class="ul-footer-widget-title">Quick Links</h3>
+
+                        <div class="ul-footer-widget-links">
+                            <a href="about.html">About Us</a>
+                            <a href="shop-locator.html">Shop</a>
+                            <a href="products.html">Products</a>
+                            <a href="blog.html">Blogs</a>
+                            <a href="contact.html">Contact Us</a>
+                        </div>
+                    </div>
+
+                    <div class="ul-footer-widget">
+                        <h3 class="ul-footer-widget-title">Our Snacks</h3>
+
+                        <div class="ul-footer-widget-links">
+                            <a href="products.html#kondaji-chivda">Kondaji Chivda</a>
+                            <a href="products.html#makhmal-chivda">Makhmal Chivda</a>
+                            <a href="products.html#maka-chivda">Maka Chivda</a>
+                            <a href="products.html#krushna-bhel">Krushna Bhel</a>
+                            <a href="products.html#jain-chivda">Jain Chivda</a>
+                            <a href="products.html#vishal-bhel">Vishal Bhel</a>
+                        </div>
+                    </div>
+
+                    <div class="ul-footer-widget ul-nwsltr-widget">
+                        <h3 class="ul-footer-widget-title">Customer Services</h3>
+                        <div class="ul-footer-widget-links">
+                            <span>Monday – Saturday : <span class="colored">8am – 8pm</span></span>
+                            <span><i class="flaticon-phone-call"></i><span class="phno"> <a href="tel:+91 9420512345">+91 9420512345</a></span></span>
+                            <span><i class="flaticon-phone-call"></i><span class="phno"> <a href="tel:+91 9422273553">+91 9422273553</a></span></span>
+                        </div>
+                    </div>
+                    
+                            
+                </div>
+            </div>
+
+            <!-- vector -->
+            <div class="ul-footer-vectors">
+                <img src="assets/img/foooter-vector.png" alt="Footer Image" class="ul-footer-vector-1">
+                <img src="assets/img/footer-vector-1.png" alt="Footer Image" class="ul-footer-vector-2">
+                <img src="assets/img/footer-vector-2.png" alt="Footer Image" class="ul-footer-vector-3">
+            </div>
+        </div>
+
+        <!-- footer bottom -->
+        <div class="ul-footer-bottom">
+            <div class="ul-container">
+                <div class="ul-footer-bottom-wrapper">
+                    <p class="copyright-txt">&copy;
+                        <script>document.write(new Date().getFullYear())</script> DAS&sup2 - ESTPL. All rights reserved
+                    </p>
+                    <div class="ul-footer-bottom-nav"><a href="#">Terms & Conditions</a> <a href="#">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER SECTION END -->
+
+    <!-- libraries JS -->
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/splide/splide.min.js"></script>
+    <script src="assets/vendor/splide/splide-extension-auto-scroll.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/slim-select/slimselect.min.js"></script>
+    <script src="assets/vendor/animate-wow/wow.min.js"></script>
+    <script src="assets/vendor/splittype/index.min.js"></script>
+    <script src="assets/vendor/mixitup/mixitup.min.js"></script>
+    <script src="assets/vendor/fslightbox/fslightbox.js"></script>
+
+    <!-- custom JS -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/product-page.js"></script>
+    <script src="assets/js/cart-display.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/checkout.js"></script>
+</body>
+
+</html>

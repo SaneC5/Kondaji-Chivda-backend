@@ -1,0 +1,332 @@
+<!-- public/admin/products.html (updated) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manage Products | Kondaji Admin</title>
+  <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+
+    /* Action Button */
+    .action-buttons {
+      margin-bottom: 25px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, rgb(46, 7, 0), var(--accent-color));
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-weight: 500;
+      box-shadow: 0 2px 8px rgba(52, 152, 219, 0.3);
+      transition: all 0.3s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(52, 152, 219, 0.4);
+    }
+
+    .table thead th {
+      font-size: 0.9rem;
+    }
+
+    .table tbody td {
+      font-size: 0.85rem;
+    }
+
+    .table tbody td img {
+      border-radius: 4px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .btn-sm {
+      font-size: 1rem;
+    }
+
+    .btn-warning {
+      background-color: #f39c12;
+      border-color: #f39c12;
+    }
+
+    .btn-warning:hover {
+      background-color: #e67e22;
+      border-color: #e67e22;
+    }
+
+    /* Modal Enhancements */
+    .modal-header {
+      background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+      color: white;
+      border-bottom: none;
+    }
+
+    .modal-title {
+      font-weight: 600;
+    }
+
+    .btn-close {
+      filter: invert(1);
+    }
+
+    .current-images-section {
+      background: #f8f9fa;
+      padding: 15px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+
+    #thumbnailPreview img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 2px solid #ddd;
+    }
+
+    #currentThumbs img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-right: 8px;
+      margin-bottom: 8px;
+      border: 1px solid #ddd;
+    }
+
+    .stocks-admin-product{
+      padding: 10px !important;
+    }
+    .stock-btn {
+    height: 15px;
+    width: 15px;
+    margin: 0% !important;
+    font-size: 0.7rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="admin-header">
+    <div class="brand-section">
+      <button class="sidebar-toggle" id="sidebarToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <h1 class="brand-name">Kondaji Admin</h1>
+    </div>
+    <div class="user-section">
+      <span class="welcome-text" id="welcomeAdmin">Welcome, Admin</span>
+      <a href="/admin/logout" class="logout-btn">
+        <i class="fas fa-sign-out-alt"></i>
+        Logout
+      </a>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-nav">
+      <div class="nav-item">
+        <a class="nav-link" href="index.html">
+          <i class="fas fa-tachometer-alt"></i>
+          Dashboard
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="users.html">
+          <i class="fas fa-users"></i>
+          Users
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link active" href="products.html">
+          <i class="fas fa-box"></i>
+          Products
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="orders.html">
+          <i class="fas fa-shopping-cart"></i>
+          Orders
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="reviews.html">
+          <i class="fas fa-star"></i>
+          Reviews
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="distributors.html">
+          <i class="fas fa-truck"></i>
+          Distributors
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="contacts.html">
+          <i class="fas fa-envelope"></i>
+          Contacts
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sidebar Overlay for Mobile -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Main Content -->
+  <main class="main-content" id="mainContent">
+    <h2 class="page-title">Products Management</h2>
+    
+    <div class="action-buttons">
+      <button id="newProductBtn" class="btn btn-primary">
+        <i class="fas fa-plus me-2"></i>Add New Product
+      </button>
+    </div>
+
+    <div class="table-container">
+      <table class="table table-hover" id="productsTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Weight</th>
+            <th>Stock</th>
+            <th>Category</th>
+            <th>Short Desc</th>
+            <th>Long Desc</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Populated by products.js -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Modal for Add / Edit -->
+    <div id="productModal" class="modal fade" tabindex="-1">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">
+              <i class="fas fa-box me-2"></i>Add / Edit Product
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="current-images-section">
+              <p class="mb-2 fw-bold"><i class="fas fa-image me-2"></i>Current Main Image:</p>
+              <img id="currentMainImg" src="" width="100" class="mb-3" />
+              <p class="mb-2 fw-bold"><i class="fas fa-images me-2"></i>Current Thumbnails:</p>
+              <div id="currentThumbs" class="d-flex flex-wrap"></div>
+            </div>
+            
+            <form id="productForm" enctype="multipart/form-data">
+              <input type="hidden" id="productId" />
+              <input type="hidden" id="prodMainImgFilename" name="existing_main_image" />
+              <input type="hidden" id="prodThumbnailsFilenames" name="existing_thumbnails" />
+              
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="form-group mb-3">
+                    <label class="form-label fw-semibold">
+                      <i class="fas fa-tag me-2"></i>Name
+                    </label>
+                    <input type="text" id="prodName" name="name" class="form-control" required />
+                  </div>
+                  <div class="form-group mb-3">
+                    <label class="form-label fw-semibold">
+                      <i class="fas fa-rupee-sign me-2"></i>Price
+                    </label>
+                    <input type="number" id="prodPrice" name="price" step="0.01" class="form-control" required />
+                  </div>
+                  <div class="form-group mb-3">
+                    <label class="form-label fw-semibold">
+                      <i class="fas fa-weight-hanging me-2"></i>Weight
+                    </label>
+                    <input type="text" id="prodWeight" name="weight" class="form-control" required />
+                  </div>
+                  <div class="form-group mb-3">
+                    <label for="prodStock" class="form-label">Stock Quantity <span class="text-danger">*</span></label>
+                    <input type="number" class="form-control" id="prodStock" name="stock" min="0" value="0" step="1" required>
+                    <div class="form-text">Enter the available stock quantity for this product</div>
+                  </div>
+                  <div class="form-group mb-3">
+                    <label class="form-label fw-semibold">
+                      <i class="fas fa-list me-2"></i>Category Key
+                    </label>
+                    <input type="text" id="prodCategory" name="category_key" class="form-control" required />
+                  </div>
+                  <div class="form-group mb-3">
+                    <label class="form-label fw-semibold">
+                      <i class="fas fa-image me-2"></i>Main Image
+                    </label>
+                    <input type="file" name="main_image" id="prodMainImgFile" class="form-control" accept="image/*" />
+                    <small class="text-muted">Required for new products</small>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-group mb-3">
+                    <label class="form-label fw-semibold">
+                      <i class="fas fa-images me-2"></i>Thumbnails
+                    </label>
+                    <div class="thumbnail-upload-container">
+                      <input type="file" name="thumbnails" id="prodThumbnailsFiles" class="form-control" accept="image/*" multiple />
+                      <div class="upload-instructions">
+                        <i class="fas fa-camera"></i>
+                        <span id="thumbnailUploadText">Select up to 4 images</span><br>
+                        <small>You can add images one by one or select multiple at once</small>
+                      </div>
+                      <div id="thumbnailCount">0/4 images selected</div>
+                    </div>
+                    <div id="thumbnailPreview"></div>
+                  </div>
+                  <div class="form-group mb-3">
+                    <label class="form-label fw-semibold">
+                      <i class="fas fa-align-left me-2"></i>Short Description
+                    </label>
+                    <textarea id="prodShortDesc" name="short_desc" class="form-control" rows="2"></textarea>
+                  </div>
+                  <div class="form-group mb-3">
+                    <label class="form-label fw-semibold">
+                      <i class="fas fa-align-justify me-2"></i>Long Description
+                    </label>
+                    <textarea id="prodLongDesc" name="long_desc" class="form-control" rows="4"></textarea>
+                  </div>
+                </div>
+              </div>
+              <div class="text-end">
+                <button type="submit" class="btn btn-success">
+                  <i class="fas fa-save me-2"></i>Save Product
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/admin/admin.js"></script>
+  <script src="../assets/js/admin/products.js"></script>
+</body>
+</html>

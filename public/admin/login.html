@@ -1,0 +1,39 @@
+<!-- public/admin/login.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Login | Kondaji Chivda</title>
+  <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  
+</head>
+<body class="login-body">
+  <div class="login-container">
+    <div class="login-logo"><img src="/assets/img/kondaji-logo.png"></div>
+    <h3 class="mb-4 text-center">Admin Login</h3>
+    <form action="/admin/login" method="POST">
+      <div class="form-group log-email mb-3">
+        <img src="/assets/img/admin/log-user.png">
+        <input type="email" name="email" id="email" placeholder="Admin Email Address" required>
+      </div>
+      <div class="form-group log-pswrd mb-3">
+        <img src="/assets/img/admin/log-pswrd.png">
+        <input type="password" name="password" id="password" placeholder="Password" required>
+      </div>
+      <!-- Display flash errors if any -->
+      <div id="errorMsg" class="text-danger text-center mb-3"></div>
+      <button type="submit" class="btn log-loginbtn w-100">Login</button>
+    </form>
+  </div>
+
+  <script>
+    // If server redirects with an error query, show it
+    const params = new URLSearchParams(window.location.search);
+    const err = params.get('error');
+    if (err) {
+      document.getElementById('errorMsg').innerText = decodeURIComponent(err);
+    }
+  </script>
+</body>
+</html>

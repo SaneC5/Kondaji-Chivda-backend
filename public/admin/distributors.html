@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Distributor Requests | Kondaji Admin</title>
+  <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="admin-header">
+    <div class="brand-section">
+      <button class="sidebar-toggle" id="sidebarToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <h1 class="brand-name">Kondaji Admin</h1>
+    </div>
+    <div class="user-section">
+      <span class="welcome-text" id="welcomeAdmin"></span>
+      <a href="/admin/logout" class="logout-btn">
+        <i class="fas fa-sign-out-alt"></i>
+        Logout
+      </a>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-nav">
+      <div class="nav-item">
+        <a class="nav-link" href="index.html">
+          <i class="fas fa-tachometer-alt"></i>
+          Dashboard
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="users.html">
+          <i class="fas fa-users"></i>
+          Users
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="products.html">
+          <i class="fas fa-box"></i>
+          Products
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="orders.html">
+          <i class="fas fa-shopping-cart"></i>
+          Orders
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="reviews.html">
+          <i class="fas fa-star"></i>
+          Reviews
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link active" href="distributors.html">
+          <i class="fas fa-truck"></i>
+          Distributors
+        </a>
+      </div>
+      <div class="nav-item">
+        <a class="nav-link" href="contacts.html">
+          <i class="fas fa-envelope"></i>
+          Contacts
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sidebar Overlay for Mobile -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Main Content -->
+  <main class="main-content" id="mainContent">
+    <h2 class="page-title">Distributor Applications Management</h2>
+    <div class="table-container">
+      <table class="table table-striped" id="distTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Company</th>
+            <th>Type</th>
+            <th>Address</th>
+            <th>Experience</th>
+            <th>Currently Distributing</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/admin/admin.js"></script>
+  <script src="../assets/js/admin/distributors.js"></script>
+</body>
+</html>

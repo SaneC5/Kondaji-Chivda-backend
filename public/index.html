@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kondaji Chivda - Home</title>
+
+    <!-- libraries CSS -->
+    <link rel="stylesheet" href="assets/icon/flaticon_restics.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/splide/splide.min.css">
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/vendor/slim-select/slimselect.css">
+    <link rel="stylesheet" href="assets/vendor/animate-wow/animate.min.css">
+    <link rel="stylesheet" href="assets/vendor/flatpickr/flatpickr.min.css">
+
+    <!-- custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- ─── FAVICONS ─────────────────────────────────────────── -->
+    <!-- Favicon base -->
+    <link rel="icon" href="favicons/favicon.ico">
+    <!-- PNG Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
+
+    <!-- Web Manifest -->
+    <link rel="manifest" href="favicons/site.webmanifest">
+    <!--SWEET ALERT-->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- SIDEBAR SECTION START -->
+    <div class="ul-sidebar">
+        <!-- header -->
+        <div class="ul-sidebar-header">
+            <div class="ul-sidebar-header-logo">
+                <a href="index.html">
+                    <img src="assets/img/kondaji-logo.png" alt="logo" class="logo">
+                </a>
+            </div>
+            <!-- sidebar closer -->
+            <button class="ul-sidebar-closer"><i class="flaticon-close"></i></button>
+        </div>
+
+        <div class="ul-sidebar-header-nav-wrapper d-block d-lg-none"></div>
+
+
+        <!-- sidebar footer -->
+        <div class="ul-sidebar-footer">
+            <span class="ul-sidebar-footer-title">Follow us</span>
+
+            <div class="ul-sidebar-footer-social">
+                <a href="https://www.facebook.com/share/16FFp5aGfH/?mibextid=wwXIfr"><i class="flaticon-facebook"></i></a>
+                <a href="https://www.instagram.com/kondaji_chivda_nashik?igsh=MTd6aWVkdnR0OHByeQ=="><i class="flaticon-instagram"></i></a>
+                <a href="https://x.com/KondajiChiwada/status/970579325752930304"><i class="flaticon-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/kondaji-chivda-437a4751/"><i class="flaticon-linkedin-big-logo"></i></a>
+                <a href="http://www.youtube.com/@VikramWavre"><i class="flaticon-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+    <!-- SIDEBAR SECTION END -->
+
+    <!-- SEARCH MODAL SECTION START -->
+    <div class="ul-search-form-wrapper flex-grow-1 flex-shrink-0">
+        <button class="ul-search-closer"><i class="flaticon-close"></i></button>
+
+        <form action="#" class="ul-search-form">
+            <div class="ul-search-form-right">
+                <input type="search" name="search" id="ul-search" placeholder="Search Here">
+                <button type="submit"><span class="icon"><i class="flaticon-search"></i></span></button>
+            </div>
+        </form>
+    </div>
+    <!-- SEARCH MODAL SECTION END -->
+
+    <!-- HEADER SECTION START -->
+    <header class="ul-header">
+        <div class="header-top-bg-wrapper">
+            <div class="ul-header-top">
+                <div class="ul-header-container">
+                    <div class="ul-header-top-left">
+                        <div class="ul-header-contact-infos">
+                            <span class="ul-header-contact-info"><i class="flaticon-location-pin colored"></i>Nashik, Maharashtra-01</span>
+                        </div>
+                    </div>
+
+                    <div class="ul-header-top-right">
+
+                        <div class="ul-header-socials">
+                            <!-- <span class="socials-title">Follow us: </span> -->
+                            <div class="links">
+                                <a href="https://www.facebook.com/share/16FFp5aGfH/?mibextid=wwXIfr"><i class="flaticon-facebook"></i></a>
+                                <a href="https://www.instagram.com/kondaji_chivda_nashik?igsh=MTd6aWVkdnR0OHByeQ=="><i class="flaticon-instagram"></i></a>
+                                <a href="https://x.com/KondajiChiwada/status/970579325752930304"><i class="flaticon-twitter"></i></a>
+                                <a href="https://www.linkedin.com/in/kondaji-chivda-437a4751/"><i class="flaticon-linkedin-big-logo"></i></a>
+                                <a href="http://www.youtube.com/@VikramWavre"><i class="flaticon-youtube"></i></a>
+                            </div>
+                        </div>
+
+                        <div id="auth-section" class="ul-header-auth-options">
+                            <a href="/auth/google?prompt=select_account"><i class="flaticon-user-2"></i> Login</a>
+                        </div>
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-bottom-bg-wrapper to-be-sticky">
+            <div class="ul-header-bottom">
+                <div class="ul-header-bottom-wrapper ul-header-container">
+                    <div class="logo-container">
+                        <a href="index.html" class="d-inline-block"><img src="assets/img/kondaji-logo.png" alt="logo"
+                                class="logo"></a>
+                    </div>
+
+                    <!-- header nav -->
+                    <div class="ul-header-nav-wrapper">
+                        <div class="to-go-to-sidebar-in-mobile">
+                            <nav class="ul-header-nav">
+                                <a href="index.html" class="active nav-link">Home</a>
+                                <a href="about.html" class="nav-link">About</a>
+                                <div class="has-sub-menu">
+                                    <a role="button">Shop</a>
+
+                                    <div class="ul-header-submenu">
+                                        <ul>
+                                            <li><a href="shop-locator.html">Shop Locator</a></li>
+                                            <li><a href="cart.html">Cart</a></li>
+                                            <li><a href="checkout.html">Checkout</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <a href="products.html" class="nav-link">Products</a>
+                                <a href="blog.html" class="nav-link">Blogs</a>
+
+                                <a href="contact.html" class="nav-link">Contact</a>
+                            </nav>
+                        </div>
+                    </div>
+
+                    <!-- actions -->
+                    <div class="ul-header-actions">
+                        <button class="ul-header-search-opener"><i class="flaticon-search"></i></button>
+                        <a href="cart.html" class="position-relative"><button><i class="flaticon-grocery-store"></i></button><span class="cart-count position-absolute top-0 start-100 translate-middle badge rounded-circle" style="font-size: 10px; background-color: orangered;">0</span></a>
+                        <a href="products.html" class="ul-btn d-sm-inline-flex d-none"><span>Shop now </span><i class="flaticon-right"></i></a>
+                        <button class="ul-header-sidebar-opener d-lg-none d-inline-flex"><i
+                                class="flaticon-menu"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- HEADER SECTION END -->
+
+
+    <main>
+        <!-- BANNER SECTION START -->
+        <section class="ul-banner">
+            <!-- top -->
+            <div class="top">
+                <div class="row gy-4 row-cols-md-2 row-cols-1 align-items-center flex-column-reverse flex-md-row">
+                    <!-- banner text -->
+                    <div class="col">
+                        <div class="ul-banner-txt">
+                            <div class="ul-banner-txt-slider swiper">
+                                <div class="swiper-wrapper">
+                                    <!-- single slide -->
+                                    <div class="swiper-slide">
+                                        <div class="ul-banner-txt-slide">
+                                            <div class="wow animate__fadeInUp">
+                                                <span class="ul-banner-sub-title">Real Taste, Real Joy</span>
+                                                <h1 class="ul-banner-title">Authentic <img
+                                                        src="assets/img/hero-small-banner.png" alt="Image"> Maharashtra
+                                                    Snacks</h1>
+                                                <p class="ul-banner-descr">Enjoy a Heritage Blend of Crispy Poha,
+                                                    Crunchy Nuts and Bold Spices. Made with Love, just like Home.</p>
+                                                <div class="ul-banner-btns">
+                                                    <a href="products.html" class="ul-btn"><span>shop now </span><i
+                                                            class="flaticon-right"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- single slide -->
+                                    <div class="swiper-slide">
+                                        <div class="ul-banner-txt-slide">
+                                            <div class="wow animate__fadeInUp">
+                                                <span class="ul-banner-sub-title">Made Fresh, Shared Best</span>
+                                                <h1 class="ul-banner-title">Quality <img
+                                                        src="assets/img/hero-small-banner2.jpg" alt="Image"><br>You can
+                                                    Taste</h1>
+                                                <p class="ul-banner-descr">Handpicked Spices, Roasted to Perfection -
+                                                    Every Bite of Kondaji Chivda is a Flavour Explosion.</p>
+                                                <div class="ul-banner-btns">
+                                                    <a href="products.html" class="ul-btn"><span>shop now </span><i
+                                                            class="flaticon-right"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- single slide -->
+                                    <div class="swiper-slide">
+                                        <div class="ul-banner-txt-slide">
+                                            <div class="wow animate__fadeInUp">
+                                                <span class="ul-banner-sub-title">Tasty Munch, Happy Crunch</span>
+                                                <h1 class="ul-banner-title">Taste <img
+                                                        src="assets/img/hero-small-banner3.jpg" alt="Image"><br>the
+                                                    Crunch</h1>
+                                                <p class="ul-banner-descr">From Tea Time Munchies to Party Platters,
+                                                    Kondaji Chivda hits the Spot Everytime.</p>
+                                                <div class="ul-banner-btns">
+                                                    <a href="products.html" class="ul-btn"><span>shop now </span><i
+                                                            class="flaticon-right"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- img -->
+                    <div class="col">
+                        <div class="ul-banner-img wow animate__fadeInRight">
+                            <div class="ul-banner-img-slider swiper">
+                                <div class="swiper-wrapper">
+                                    <!-- single slide -->
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/hero-image.png" alt="Banner Image">
+                                    </div>
+
+                                    <!-- single slide -->
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/hero-image.png" alt="Banner Image">
+                                    </div>
+
+                                    <!-- single slide -->
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/hero-image.png" alt="Banner Image">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ul-banner-img-slider-dots"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- bottom -->
+            <div class="bottom">
+                <div class="ul-banner-txt-slider-pagination"></div>
+                <div class="ul-banner-txt-slider-nav">
+                    <button class="prev"><i class="flaticon-left-arrow"></i></button>
+                    <button class="next"><i class="flaticon-right-arrow-3"></i></button>
+                </div>
+            </div>
+
+            <!-- vector -->
+            <div class="ul-banner-vectors">
+                <!-- <img src="assets/img/foooter-vector.png" alt="vector" class="vector-1 wow animate__fadeInLeft"> -->
+                <img src="assets/img/coriander.png" alt="vector" class="vector-2 wow animate__fadeInLeft">
+                <img src="assets/img/testimonial-h-tomato-leaf.png" alt="vector" class="vector-3 wow animate__fadeInRight">
+            </div>
+        </section>
+        <!-- BANNER SECTION END -->
+
+
+        <!-- ABOUT SECTION START -->
+        <section class="ul-about ul-section-spacing wow animate__fadeInUp">
+            <div class="ul-container">
+                <div class="row row-cols-xxl-2 row-cols-1 align-items-center gy-4">
+                    <div class="col-xl-5 col-lg-4 col-md-5 col">
+                        <div class="ul-about-imgs">
+                            <div class="vector-img">
+                                <img src="assets/img/about-wodden.jpg" alt="Image">
+                            </div>
+                            <img src="assets/img/kaku1.png" alt="Image">
+                        </div>
+                    </div>
+
+                    <!-- txt -->
+                    <div class="col-xl-7 col-lg-8 col-md-7 col">
+                        <div class="ul-about-txt">
+                            <span class="ul-section-sub-title ul-section-sub-title--2"><img src="assets/img/about-icon.png" style="height: 20px;">
+                                About US <i class="flaticon-tray"></i></span>
+                            <h2 class="ul-section-title">Where Tradition Meets Taste</h2>
+                            <p class="ul-section-descr">At Kondaji Chivda, every batch is a celebration of rich flavors
+                                and culinary artistry. Drawing inspiration from global cuisines while staying rooted in
+                                Indian tradition, our snacks are expertly curated to delight your senses. With
+                                time-honored recipes and a passion for perfection, we bring you flavorful moments in
+                                every crunchy bite.</p>
+
+                            <div class="ul-about-list">
+                                <div class="ul-about-list-item">
+                                    <div class="icon"><i class="flaticon-quality"></i></div>
+                                    <div class="txt">
+                                        <h3 class="ul-about-list-item-title">Super Quality Snacks</h3>
+                                        <p class="ul-about-list-item-descr">Served our Tasty Snacks & good Snacks by
+                                            friendly</p>
+                                    </div>
+                                </div>
+
+                                <div class="ul-about-list-item">
+                                    <div class="icon"><i class="flaticon-chef"></i></div>
+                                    <div class="txt">
+                                        <h3 class="ul-about-list-item-title">Eco Commitment</h3>
+                                        <p class="ul-about-list-item-descr">We take pride in ethically sourcing our ingredients and practicing environmentally responsible production.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--<div class="ul-about-author">
+                                <div class="left">
+                                    <div class="ul-about-author-img">
+                                        <img src="assets/img/author.png" alt="Author Image">
+                                    </div>
+                                    <div class="author-txt">
+                                        <span class="ul-about-author-title">Zbuild, CEO</span>
+                                        <h3 class="ul-about-author-name">Amjad Hossen</h3>
+                                    </div>
+                                </div>
+
+                                <div class="right">
+                                    <img src="assets/img/signature.png" alt="signature">
+                                </div>
+                            </div>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- vector -->
+            <div class="ul-about-vectors">
+                <img src="assets/img/about-vector-1.png" alt="vector-1" class="vector-1 wow animate__fadeInLeft">
+                <img src="assets/img/about-vector-2.png" alt="vector" class="vector-2 wow animate__fadeInRight">
+            </div>
+        </section>
+        <!-- ABOUT SECTION END -->
+
+
+        <!-- FOODS SECTION START -->
+        <section class="ul-foods ul-section-spacing">
+            <!-- heading -->
+            <div class="ul-container">
+                <div class="ul-section-heading justify-content-center text-center">
+                    <div>
+                        <span class="ul-section-sub-title">
+                            <img src="assets/img/about-snack.png" style="height: 20px;">
+                            <span class="txt">Best Snacks</span>
+                            <img src="assets/img/about-snack.png" style="height: 20px;">
+                        </span>
+                        <h2 class="ul-section-title">Our Snacks Items</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- foods slider -->
+            <div class="ul-foods-container wow animate__fadeInUp">
+                <div class="ul-foods-slider swiper">
+                    <div class="swiper-wrapper">
+                        <!-- single item -->
+                        <div class="swiper-slide">
+                            <div class="ul-food">
+                                <div class="ul-food-img">
+                                    <img src="assets/img/NashikChivda1.png" alt="food Image">
+                                </div>
+                                <div class="ul-food-txt">
+                                    <a href="products.html#kondaji-chivda" class="ul-food-title">Kondaji Chivda</a>
+                                    <p class="ul-food-sub-title">Nashik Chivda is a crispy, flavorful Maharashtrian snack made from poha, peanuts, and spices—perfect for tea-time, travel, or festive moments.</p>
+                                    <div class="ul-food-bottom">
+                                        <!-- <span class="ul-food-price"><span class="number">Rs.245.00 (250g)</span></span> -->
+                                        <div class="ul-food-rating">
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                        </div>
+                                    </div>
+                                    <a href="products.html#kondaji-chivda"><button class="ul-food-add-to-cart-btn"><i class="flaticon-cart"></i></button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- single item -->
+                        <div class="swiper-slide">
+                            <div class="ul-food">
+                                <div class="ul-food-img">
+                                    <img src="assets/img/MakhmalChivda.png" alt="food Image">
+                                </div>
+                                <div class="ul-food-txt">
+                                    <a href="products.html#makhmal-chivda" class="ul-food-title">Makhmal Chivda</a>
+                                    <p class="ul-food-sub-title">Makhmal Kondaji Chivda is a soft, flavorful Maharashtrian snack, blending crispy ingredients with a perfect mix of spices for a delightful treat. </p>
+                                    <div class="ul-food-bottom">
+                                        <!-- <span class="ul-food-price"><span class="number">Rs.280.00 (250g)</span></span> -->
+                                        <div class="ul-food-rating">
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                        </div>
+                                    </div>
+                                    <a href="products.html#makhmal-chivda"><button class="ul-food-add-to-cart-btn"><i class="flaticon-cart"></i></button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- single item -->
+                        <div class="swiper-slide">
+                            <div class="ul-food">
+                                <div class="ul-food-img">
+                                    <img src="assets/img/MakaChivda.png" alt="food Image">
+                                </div>
+                                <div class="ul-food-txt">
+                                    <a href="products.html#maka-chivda" class="ul-food-title">Maka chivda</a>
+                                    <p class="ul-food-sub-title">Makka Chivda is a crispy, roasted Maharashtrian snack made from cornflakes, peanuts, and mild spices—perfect for guilt-free, flavorful snacking anytime. </p>
+                                    <div class="ul-food-bottom">
+                                        <!-- <span class="ul-food-price"><span class="number">Rs.265.00 (200g)</span></span> -->
+                                        <div class="ul-food-rating">
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                        </div>
+                                    </div>
+                                    <a href="products.html#maka-chivda"><button class="ul-food-add-to-cart-btn"><i class="flaticon-cart"></i></button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- single item -->
+                        <div class="swiper-slide">
+                            <div class="ul-food">
+                                <div class="ul-food-img">
+                                    <img src="assets/img/KrushnaBhel.png" alt="food Image">
+                                </div>
+                                <div class="ul-food-txt">
+                                    <a href="products.html#krushna-bhel" class="ul-food-title">Krushna Bhel</a>
+                                    <p class="ul-food-sub-title">Krushna Bhel is a flavorful Maharashtrian bhel mix made with puffed rice, sev, and spices—perfect for a quick, crunchy, and zesty chaat experience anytime.</p>
+                                    <div class="ul-food-bottom">
+                                        <!-- <span class="ul-food-price"><span class="number">Rs.240.00 (250g)</span></span> -->
+                                        <div class="ul-food-rating">
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                        </div>
+                                    </div>
+                                    <a href="products.html#krushna-bhel"><button class="ul-food-add-to-cart-btn"><i class="flaticon-cart"></i></button></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- single item -->
+                        <div class="swiper-slide">
+                            <div class="ul-food">
+                                <div class="ul-food-img">
+                                    <img src="assets/img/JainChivda.png" alt="food Image">
+                                </div>
+                                <div class="ul-food-txt">
+                                    <a href="products.html#jain-chivda" class="ul-food-title">Jain Chivda</a>
+                                    <p class="ul-food-sub-title">Jain Chivda is a light, crispy, and flavorful poha snack made without onion or garlic—perfect for Jain diets, tea-time, travel, or guilt-free munching.</p>
+                                    <div class="ul-food-bottom">
+                                        <!-- <span class="ul-food-price"><span class="number">Rs.250.00 (250g)</span></span> -->
+                                        <div class="ul-food-rating">
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                        </div>
+                                    </div>
+                                    <a href="products.html#jain-chivda"><button class="ul-food-add-to-cart-btn"><i class="flaticon-cart"></i></button></a>     
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- single item -->
+                        <div class="swiper-slide">
+                            <div class="ul-food">
+                                <div class="ul-food-img">
+                                    <img src="assets/img/VishalBhel.png" alt="food Image">
+                                </div>
+                                <div class="ul-food-txt">
+                                    <a href="products.html#vishal-bhel" class="ul-food-title">Vishal Bhel</a>
+                                    <p class="ul-food-sub-title">Vishal Bhel Kondaji is a tangy, crunchy bhel mix, offering a refreshing burst of <br>flavors with every bite—ideal for a savory snack break.</p>
+                                    <div class="ul-food-bottom">
+                                        <!-- <span class="ul-food-price"><span class="number">Rs.340.00 (1kg)</span></span> -->
+                                        <div class="ul-food-rating">
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                            <i class="flaticon-star"></i>
+                                        </div>
+                                    </div>
+                                    <a href="products.html#vishal-bhel"><button class="ul-food-add-to-cart-btn"><i class="flaticon-cart"></i></button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ul-foods-slider-pagination d-none"></div>
+                </div>
+            </div>
+        </section>
+        <!-- FOODS SECTION END -->
+
+
+        <!-- VIDEO ARE START -->
+        <div class="ul-container">
+            <div class="ul-video wow animate__fadeInUp">
+                <img src="assets/img/video-cover.png" alt="Video Cover">
+                <a href="https://youtu.be/asLX-Sw_RSo?si=D8HOF6vun4r2X7Bs" data-fslightbox="video" class="ul-video-btn">
+                    <i class="flaticon-play"></i>
+                    <img src="assets/img/h-vid-rnd.png" alt="Video Button Round Text">
+                </a>
+            </div>
+        </div>
+        <!-- VIDEO ARE END -->
+
+
+        <!-- DISCOUNT SECTION START 
+        <section class="ul-discount ul-section-spacing">
+            <div class="ul-container wow animate__fadeInUp">
+                <div class="row g-4">
+                    <div class="col-md-5">
+                        <div class="ul-discount-txt">
+                            <span class="ul-section-sub-title ul-section-sub-title--2"><i class="flaticon-tray"></i> Enjoy Our Dishes <i class="flaticon-tray"></i></span>
+                            <h2 class="ul-section-title">We serve and deliver delectable food.</h2>
+                            <span class="ul-discount-second-title">What Are The Restaurant’s Operating Hours?</span>
+                            <p class="ul-section-descr">It is a long established fact that a reader will be distracted lorem the readable content of a page when looking </p>
+                            <div class="ul-discount-countdown">
+                                <h3 class="ul-discount-countdown-title">Get Discount Every Item</h3>
+                                <div class="ul-countdown">
+                                    <div class="ul-countdown-item">
+                                        <span class="number days">20</span>
+                                        <span class="label">Days</span>
+                                    </div>
+                                    <div class="ul-countdown-item">
+                                        <span class="number hours">48</span>
+                                        <span class="label">hrs</span>
+                                    </div>
+                                    <div class="ul-countdown-item">
+                                        <span class="number minutes">16</span>
+                                        <span class="label">mins</span>
+                                    </div>
+                                    <div class="ul-countdown-item">
+                                        <span class="number seconds">38</span>
+                                        <span class="label">secs</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="ul-btn ul-btn--2"><span>Order Now </span><i class="flaticon-right"></i></a>
+                        </div>
+                    </div>
+
+                    image 
+                    <div class="col-md-7">
+                        <div class="ul-discount-img">
+                            <img src="assets/img/discount-img.jpg" alt="Image" class="main-img">
+                            <img src="assets/img/discount-product-img.png" alt="Discount Product" class="ul-discount-product-img">
+                            <img src="assets/img/discount-sticker.png" alt="Discount Sticker" class="discount-sticker">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            vector 
+            <img src="assets/img/discount-vector.png" alt="Vector Image" class="ul-discount-vector wow animate__fadeInRight">
+        </section>
+        DISCOUNT SECTION END -->
+
+
+        <!-- MENU SECTION START -->
+        <section class="ul-menus ul-section-spacing">
+            <!-- sub title -->
+            <div class="ul-container">
+                <div class="ul-section-heading justify-content-center text-center">
+                    <div>
+                        <span class="ul-section-sub-title"><img src="assets/img/gallery-icon.png" style="height: 15px;"> Gallery<img src="assets/img/gallery-icon.png" style="height: 15px;"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- section title slider -->
+            <div class="ul-menus-title-slider splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide">
+                            <h2 class="ul-menus-title-txt">KONDAJI CHIVDA</h2>
+                        </li>
+                        <li class="splide__slide">
+                            <h2 class="ul-menus-title-txt">MAKHMAK CHIVDA</h2>
+                        </li>
+                        <li class="splide__slide">
+                            <h2 class="ul-menus-title-txt">KRUSHNA BHEL</h2>
+                        </li>
+                        <li class="splide__slide">
+                            <h2 class="ul-menus-title-txt">MAKA CHIVDA</h2>
+                        </li>
+                        <li class="splide__slide">
+                            <h2 class="ul-menus-title-txt">JAIN CHIVDA</h2>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- GALLERY SECTION START -->
+            <section class="ul-inner-gallery ul-section-spacing">
+                <div class="ul-container wow animate__fadeInUp">
+                    <div class="row row-cols-md-3 row-cols-2 row-cols-xxs-1 ul-bs-row">
+                        <div class="col">
+                            <div class="ul-inner-gallery-item">
+                                <a href="assets/img/Gallery5.jpg" data-fslightbox="gallery"><i
+                                        class="flaticon-plus"></i></a>
+                                <img src="assets/img/Gallery5.jpg" alt="Image">
+                            </div>
+                            <div class="ul-inner-gallery-item">
+                                <a href="assets/img/gallery3.jpg" data-fslightbox="gallery"><i
+                                        class="flaticon-plus"></i></a>
+                                <img src="assets/img/gallery3.jpg" alt="Image">
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="ul-inner-gallery-item">
+                                <a href="assets/img/Gallery1.jpg" data-fslightbox="gallery"><i
+                                        class="flaticon-plus"></i></a>
+                                <img src="assets/img/Gallery1.jpg" alt="Image">
+                            </div>
+                            <div class="ul-inner-gallery-item">
+                                <a href="assets/img/gallery4.jpg" data-fslightbox="gallery"><i
+                                        class="flaticon-plus"></i></a>
+                                <img src="assets/img/gallery4.jpg" alt="Image">
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="ul-inner-gallery-item">
+                                <a href="assets/img/gallery2.jpg" data-fslightbox="gallery"><i
+                                        class="flaticon-plus"></i></a>
+                                <img src="assets/img/gallery2.jpg" alt="Image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- GALLERY SECTION END -->
+
+            <!-- vectors -->
+            <div class="ul-menus-vectors">
+                <img src="assets/img/h-testimonial-snack.png" alt="Vector" class="vector-1">
+                <img src="assets/img/menu-vector-2.png" alt="Vector" class="vector-2">
+            </div>
+        </section>
+        <!-- MENU SECTION END -->
+
+
+        <!-- SPECIALITY SECTION START 
+        <section class="ul-specialities ul-section-spacing">
+            <div class="ul-container">
+                <div class="row ul-bs-row">
+                     img 
+                    <div class="col-xl-7 col-lg-6">
+                        <div class="ul-specialities-img">
+                            <img src="assets/img/speciality-img-bg.svg" alt="Background Shape" class="bg-shape">
+                            <img src="assets/img/specialities-img.png" alt="Image" class="main-img">
+                            <img src="assets/img/banner-vector-2.png" alt="vector" class="vector">
+                        </div>
+                    </div>
+
+                     txt 
+                    <div class="col-xl-5 col-lg-6">
+                        <div class="ul-specialities-txt">
+                            <span class="ul-section-sub-title"><i class="flaticon-tray"></i> WE PUT 100% OF LOVE AND
+                                DEDICATION</span>
+                            <h2 class="ul-section-title">Creating the Best Dining Experience for Families.</h2>
+                            <p class="ul-section-descr">Every dish is not just prepared it's a crafted with a savor the
+                                a utmost precision and a deep understanding sdf of flavor harmony.</p>
+
+                            <ul class="ul-specialities-list">
+                                <li class="ul-speciality"><i class="flaticon-checked"></i><span class="txt">Additional
+                                        charge for premium toppings</span></li>
+                                <li class="ul-speciality"><i class="flaticon-checked"></i><span class="txt">Minimum of 2
+                                        required.</span></li>
+                                <li class="ul-speciality"><i class="flaticon-checked"></i><span class="txt">Premium
+                                        toppings are fixed</span></li>
+                            </ul>
+
+                            <a href="about.html" class="ul-btn ul-btn--2"><span>Know More </span><i
+                                    class="flaticon-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        SPECIALITY SECTION END -->
+
+
+        <!-- BOOKING SECTION START -->
+        <section class="ul-booking ul-section-spacing">
+            <div class="ul-container">
+                <div class="row">
+                    <div class="col-md-8 col-12">
+                        <div class="ul-booking-form-wrapper">
+                            <span class="ul-section-sub-title" style="display: flex; text-align: center;"><img
+                                    src="assets/img/trust.png" style="height: 30px;"> Become a Distributor <img
+                                    src="assets/img/contract.png" style="height: 30px;"></span>
+                            <h2 class="ul-section-title" style="text-align: center;">Join us as a distributor for <span
+                                    id="text-gradi">Kondaji Chivda</span> and offer <span
+                                    id="text-gradi">Premium</span>, <span id="text-gradi">Authentic Snacks</span> to
+                                your Market</h2>
+
+                            <form id="distributorForm" class="ul-booking-form">
+                                <div class="row row-cols-2 row-cols-xxs-1">
+                                    <div class="col">
+                                        <div class="form-group">
+                                            <label for="full-name">Full Name*</label>
+                                            <div class="ul-time-input-wrapper">
+                                                <input type="text" name="full-name" id="full-name" class="form-control"
+                                                    placeholder="Enter your full name" required>
+                                                <i class="flaticon-user-2"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="form-group">
+                                            <label for="email">Email Address*</label>
+                                            <div class="ul-time-input-wrapper">
+                                                <input type="email" name="email" id="email" class="form-control"
+                                                    placeholder="Enter your email address" required>
+                                                <i class="flaticon-mail"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="form-group">
+                                            <label for="phone-number">Phone Number*</label>
+                                            <div class="ul-time-input-wrapper">
+                                                <input type="tel" name="phone-number" id="phone-number"
+                                                    class="form-control" placeholder="Enter your phone number" required>
+                                                <i class="flaticon-phone-call"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="form-group">
+                                            <label for="company-name">Company Name*</label>
+                                            <div class="ul-time-input-wrapper">
+                                                <input type="text" name="company-name" id="company-name"
+                                                    class="form-control" placeholder="Enter your company name" required>
+                                                <img src="assets/img/office-building.png" class="dformi">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group service-type-wrapper">
+                                            <label for="business-type">Business Type*</label>
+                                            <select name="business-type" id="business-type" class="form-control"
+                                                required style="cursor: pointer;">
+                                                <option value="retailer"
+                                                    style="background-color: rgb(255, 237, 197); padding: 0px 10px; border-radius: 5px;">
+                                                    Retailer</option>
+                                                <option value="wholesaler"
+                                                    style="background-color: rgb(255, 255, 255); padding: 0px 10px; border-radius: 5px;">
+                                                    Wholesaler</option>
+                                                <option value="online-store"
+                                                    style="background-color: rgb(255, 237, 197); padding: 0px 10px; border-radius: 5px;">
+                                                    Online Store</option>
+                                                <option value="distributor"
+                                                    style="background-color: rgb(255, 255, 255); padding: 0px 10px; border-radius: 5px;">
+                                                    Distributor</option>
+                                                <option value="other"
+                                                    style="background-color: rgb(255, 237, 197); padding: 0px 10px; border-radius: 5px;">
+                                                    Other</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label for="business-address">Business Address*</label>
+                                            <div class="ul-time-input-wrapper">
+                                                <input type="text" name="business-address" id="business-address"
+                                                    class="form-control" placeholder="Enter your business address"
+                                                    required>
+                                                <i class="flaticon-location-pin"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="form-group service-type-wrapper">
+                                            <label for="experience">Years of Experience*</label>
+                                            <select name="experience" id="experience" class="form-control" required
+                                                style="height: 45px;">
+                                                <option value="0-1">0-1 years</option>
+                                                <option value="1-3">1-3 years</option>
+                                                <option value="3-5">3-5 years</option>
+                                                <option value="5+">5+ years</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col">
+                                        <div class="form-group">
+                                            <label for="current-distribution">Do you currently distribute food
+                                                products?</label>
+                                            <div class="ul-time-input-wrapper distform">
+                                                <label for="yes" style="color: black; margin: 0%;">Yes</label>
+                                                <input type="radio" name="current-distribution" id="yesd" value="yes"
+                                                    required> |
+                                                <label for="no" style="color: black; margin: 0%;">No</label>
+                                                <input type="radio" name="current-distribution" id="nod" value="no"
+                                                    required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <label for="booking-message">Additional Comments or Questions</label>
+                                            <textarea name="additional-info" id="additional-info" class="form-control"
+                                                placeholder="Type here..."></textarea>
+                                        </div>
+                                    </div>
+                                    <!-- <div class="col-12">
+                                        <div class="form-group">
+                                            <label id="distsec">
+                                                <input type="checkbox" name="terms" required> I agree to the <a
+                                                    href="#">terms and conditions</a> and <a href="#">privacy
+                                                    policy</a>.
+                                            </label>
+                                        </div>
+                                    </div> -->
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <button type="submit" class="ul-btn"><span>submit </span><i
+                                                    class="flaticon-right"></i></button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- BOOKING SECTION END -->
+
+
+        <!-- TESTIMONIAL SECTION START -->
+        <section class="ul-testimonial">
+            <div class="overflow-hidden ul-section-spacing">
+                <div class="ul-container">
+                    <div class="row align-items-center gy-4">
+                        <!-- img -->
+                        <div class="col-md-5">
+                            <div class="ul-testimonial-img wow animate__fadeInUp">
+                                <img src="assets/img/testimonialmain.png" alt="Testimonial Image" class="main-img">
+                                <div class="sm-imgs">
+                                    <img src="assets/img/testimonial-home1.png" alt="image" class="sm-img">
+                                    <img src="assets/img/testimonial-home2.png" alt="image" class="sm-img">
+                                    <img src="assets/img/testimonial-home3.png" alt="image" class="sm-img">
+                                </div>
+                                <div class="vectors">
+                                    <img src="assets/img/testimonial-h-tomato.png" alt="vector" class="vector-1">
+                                    <img src="assets/img/testimonial-h-chilli.png" alt="vector" class="vector-2">
+                                    <img src="assets/img/testimonial-h-leaves.png" alt="vector" class="vector-3">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- testimonial slider -->
+                        <div class="col-md-7">
+                            <div class="ul-testimonial-txt wow animate__fadeInUp">
+                                <div class="ul-section-heading">
+                                    <div>
+                                        <span class="ul-section-sub-title ul-section-sub-title--2"><i
+                                                class="flaticon-quote"></i> Testimonials <i
+                                                class="flaticon-quote"></i></span>
+                                        <h2 class="ul-section-title">What have lots of happy customer feedback</h2>
+                                    </div>
+                                </div>
+                                <div class="ul-testimonial-slider swiper">
+                                    <div class="swiper-wrapper">
+                                        <!-- single slide -->
+                                        <div class="swiper-slide">
+                                            <div class="ul-testimony">
+                                                <span class="icon"><i class="flaticon-quote-1"></i></span>
+                                                <p class="ul-testimony-txt">“Absolutely love the taste! Kondaji Chiwda
+                                                    reminds me of the traditional homemade snacks my grandmother used to
+                                                    make. Perfect balance of spice and crunch.”
+                                                    — Sneha R., Indore</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- single slide -->
+                                        <div class="swiper-slide">
+                                            <div class="ul-testimony">
+                                                <span class="icon"><i class="flaticon-quote-1"></i></span>
+                                                <p class="ul-testimony-txt">“Authentic Maharashtrian taste packed in
+                                                    every bite! I gifted a few packets to my relatives abroad and they
+                                                    couldn't stop praising it.”
+                                                    — Anjali K., Nashik</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- single slide -->
+                                        <div class="swiper-slide">
+                                            <div class="ul-testimony">
+                                                <span class="icon"><i class="flaticon-quote-1"></i></span>
+                                                <p class="ul-testimony-txt">“This is not just chiwda—it's a nostalgia
+                                                    trip. Reminds me of festive times back home. Highly recommended for
+                                                    anyone craving authentic flavors.”
+                                                    — Meera T., Bangalore</p>
+                                            </div>
+                                        </div>
+
+                                        <!-- single slide -->
+                                        <div class="swiper-slide">
+                                            <div class="ul-testimony">
+                                                <span class="icon"><i class="flaticon-quote-1"></i></span>
+                                                <p class="ul-testimony-txt">“It’s my go-to evening snack now. Light,
+                                                    crispy, and full of flavor. What I appreciate most is that it’s not
+                                                    too oily like other brands.”
+                                                    — Rahul M., Mumbai</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bottom">
+                                    <div class="ul-testimonial-reviewer-slider swiper">
+                                        <div class="swiper-wrapper">
+                                            <!-- single reviewer slide -->
+                                            <div class="swiper-slide">
+                                                <div class="ul-testimonial-reviewer">
+                                                    <img src="assets/img/reviewer-h-1.png" alt="Reviewer Image"
+                                                        class="reviewer-img">
+                                                </div>
+                                            </div>
+
+                                            <!-- single reviewer slide -->
+                                            <div class="swiper-slide">
+                                                <div class="ul-testimonial-reviewer">
+                                                    <img src="assets/img/reviewer-h-2.png" alt="Reviewer Image"
+                                                        class="reviewer-img">
+                                                </div>
+                                            </div>
+
+                                            <!-- single reviewer slide -->
+                                            <div class="swiper-slide">
+                                                <div class="ul-testimonial-reviewer">
+                                                    <img src="assets/img/reviewer-h-3.png" alt="Reviewer Image"
+                                                        class="reviewer-img">
+                                                </div>
+                                            </div>
+
+                                            <!-- single reviewer slide -->
+                                            <div class="swiper-slide">
+                                                <div class="ul-testimonial-reviewer">
+                                                    <img src="assets/img/reviewer-h-4.png" alt="Reviewer Image"
+                                                        class="reviewer-img">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <span class="stroke"></span>
+                                    <div class="ul-testimonial-slider-nav">
+                                        <button class="prev"><i class="flaticon-left-arrow"></i></button>
+                                        <button class="next"><i class="flaticon-right-arrow-3"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- vectors -->
+                <div class="ul-testimonial-vectors">
+                    <img src="assets/img/h-testimonial-snack.png" alt="vecto" class="vector-1 wow animate__fadeInLeft">
+                    <img src="assets/img/testimonial-h-cta-lemon.png" alt="vecto"
+                        class="vector-2 wow animate__fadeInLeft">
+                    <img src="assets/img/testimonial-h-leaf.png" alt="vecto" class="vector-3 wow animate__fadeInRight">
+                    <img src="assets/img/testimonial-h-tomato-leaf.png" alt="vecto"
+                        class="vector-4 wow animate__fadeInRight">
+                </div>
+            </div>
+        </section>
+        <!-- TESTIMONIAL SECTION END -->
+
+
+        <!-- CALL TO ACTION AREA START -->
+        <div class="ul-container">
+            <div class="ul-cta-wrapper">
+                <div class="ul-cta">
+                    <div class="ul-cta-txt">
+                        <h2 class="ul-section-title">🎁 Celebrate with Kondaji Chivda Gift Box!.</h2>
+                        <p class="ul-section-descr">Introducing the exclusive Kondaji Chivda Gift Box—perfect for festive gifting or sharing with loved ones! With elegant packaging and premium taste, it's the ultimate treat for every occasion.</p>
+                        <a href="products.html" class="ul-btn"><span>Shop Now </span><i class="flaticon-right"></i></a>
+                    </div>
+
+                    <div class="ul-cta-imgs">
+                        <img src="assets/img/pack2.png" alt="Image" class="main-img">
+                        <img src="assets/img/" alt="" class="sm-img">
+                    </div>
+                </div>
+
+                <div class="ul-cta-vectors">
+                    <img src="assets/img/gift-box-cta.png" alt="" class="vector-1">
+                    <img src="assets/img/gift-chips-cta.png" alt="" class="vector-2">
+                    <img src="assets/img/gift-chill-cta.png" alt="" class="vector-3">
+                </div>
+            </div>
+        </div>
+        <!-- CALL TO ACTION AREA END -->
+
+
+        <!-- BLOG SECTION START -->
+        <section class="ul-blogs ul-section-spacing">
+            <div class="ul-container wow animate__fadeInUp">
+                <!-- section heading -->
+                <div class="ul-section-heading justify-content-center text-center">
+                    <div class="left">
+                        <span class="ul-section-sub-title"><img src="assets/img/blog-icon.png" style="height: 15px;"> Latest News & Blog <img src="assets/img/blog-icon.png" style="height: 15px;"></span>
+                        <h2 class="ul-section-title">Our News & Events</h2>
+                    </div>
+                </div>
+
+
+                <div class="row row-cols-md-3 row-cols-2 row-cols-xxs-1 ul-bs-row">
+                    <!-- single blog -->
+                    <div class="col">
+                        <div class="ul-blog">
+                            <div class="ul-blog-img"><img src="assets/img/BLOG1.png" alt="Blog Image">
+                                <span class="date">10 Apr</span>
+                            </div>
+                            <div class="ul-blog-txt">
+                                <div class="ul-blog-infos">
+                                    <!-- single info -->
+                                    <div class="ul-blog-info">
+                                        <span class="icon"><i class="flaticon-user-2"></i></span>
+                                        <span class="text font-normal text-[14px] text-etGray">By Admin</span>
+                                    </div>
+                                    <!-- single info -->
+                                </div>
+                                <a href="blog.html" class="ul-blog-title">How Kondaji Chivda Brings Authentic Taste to Every Bite</a>
+                                <a href="blog.html" class="ul-blog-btn">Read More <span class="icon"><i
+                                            class="flaticon-right-arrow-4"></i></span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- single blog -->
+                    <div class="col">
+                        <div class="ul-blog">
+                            <div class="ul-blog-img"><img src="assets/img/BLOG2.png" alt="Blog Image">
+                                <span class="date">16 July</span>
+                            </div>
+                            <div class="ul-blog-txt">
+                                <div class="ul-blog-infos">
+                                    <!-- single info -->
+                                    <div class="ul-blog-info">
+                                        <span class="icon"><i class="flaticon-user-2"></i></span>
+                                        <span class="text font-normal text-[14px] text-etGray">By Admin</span>
+                                    </div>
+                                </div>
+                                <a href="blog.html" class="ul-blog-title">Top 5 Snacks to Pair with Kondaji Chivda</a>
+                                <a href="blog.html" class="ul-blog-btn">Read More <span class="icon"><i
+                                            class="flaticon-right-arrow-4"></i></span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- single blog -->
+                    <div class="col mx-auto">
+                        <div class="ul-blog">
+                            <div class="ul-blog-img"><img src="assets/img/BLOG3.png" alt="Blog Image">
+                                <span class="date">15 Dec</span>
+                            </div>
+                            <div class="ul-blog-txt">
+                                <div class="ul-blog-infos">
+                                    <!-- single info -->
+                                    <div class="ul-blog-info">
+                                        <span class="icon"><i class="flaticon-user-2"></i></span>
+                                        <span class="text font-normal text-[14px] text-etGray">By Admin</span>
+                                    </div>
+                                    
+                                </div>
+                                <a href="blog.html" class="ul-blog-title">Behind the Scenes: How We Craft Kondaji Chivda</a>
+                                <a href="blog.html" class="ul-blog-btn">Read More <span class="icon"><i
+                                            class="flaticon-right-arrow-4"></i></span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ul-blogs-vectors">
+                <img src="assets/img/banner-vector-2.png" alt="Blog Image" class="vector-1">
+                <img src="assets/img/blog-vector.png" alt="Blog Image" class="vector-2">
+            </div>
+        </section>
+        <!-- BLOG SECTION END -->
+
+
+        <!-- PARTNERS AREA START
+        <div class="ul-partners-area">
+            <div class="ul-container wow animate__fadeInUp">
+                <div class="ul-partners-slider swiper">
+                    <div class="swiper-wrapper align-items-center">
+                        single slide 
+                        <div class="swiper-slide">
+                            <img src="assets/img/partner-1.png" alt="Parter Logo">
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <img src="assets/img/partner-2.png" alt="Parter Logo">
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <img src="assets/img/partner-3.png" alt="Parter Logo">
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <img src="assets/img/partner-4.png" alt="Parter Logo">
+                        </div>
+                        <
+                        <div class="swiper-slide">
+                            <img src="assets/img/partner-5.png" alt="Parter Logo">
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <img src="assets/img/partner-1.png" alt="Parter Logo">
+                        </div>
+                        
+                        <div class="swiper-slide">
+                            <img src="assets/img/partner-2.png" alt="Parter Logo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        PARTNERS AREA END -->
+
+
+        <!-- APP AD SECTION START -->
+        <div class="ul-app-ad-bg-wrapper">
+            <div class="ul-app-ad wow animate__fadeInUp">
+                <div class="ul-app-ad-content">
+                    <div class="row align-items-center gy-2">
+                        <!-- txt -->
+                        <div class="col-lg-6">
+                            <div class="ul-app-ad-txt">
+                                <span class="ul-section-sub-title"><img src="assets/img/services-icon.png" style="height: 18px;"> Services <img src="assets/img/services-icon.png" style="height: 18px;"></span>
+                                <h2 class="ul-section-title">🚚 Safe & Speedy Delivery by Kondaji Chivda</h2>
+                                <p>Why wait when your favorite Kondaji Chivda is just a few clicks away? With our lightning-fast delivery service and super-smooth online ordering experience, you’ll be crunching into freshness in no time! 100% hygienic, packed with love, and delivered straight to your doorstep. No long forms, no delays – just hit “Order Now” and zoom straight to checkout.<span id="text-gradi-about"> Jaldi order karo... swad aa jayega!</span></p>
+                                <div class="ul-app-ad-btns">
+                                    <a href="checkout.html">
+                                        <button>
+                                            <i class="flaticon-checked"></i>
+                                            <span class="d-block">
+                                                <span class="sub-title">Place Yor Order</span>
+                                                <span class="title">Checkout</span>
+                                            </span>
+                                        </button>
+                                    </a>
+                                    <!-- <button>
+                                        <i class="flaticon-play"></i>
+                                        <span class="d-block">
+                                            <span class="sub-title">Get in on</span>
+                                            <span class="title">Flipcart</span>
+                                        </span>
+                                    </button> -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- img -->
+                        <div class="col-lg-6 align-self-end">
+                            <div class="ul-app-ad-imgs">
+                                <div class="ul-app-ad-img">
+                                    
+                                        <!-- <img src="assets/img/arrow-shape.png" alt="Discount Tag" class="ul-app-ad-discount-tag"> -->
+                                    <!-- app screenshot 1
+                                    <img src="assets/img/app-ad-ss-1.png" alt="App screenshot" class="ul-app-ad-ss-1"> -->
+                                </div>
+                                <div class="ul-app-ad-img">
+                                    <!-- app screenshot 2 -->
+                                    <img src="assets/img/delivery-man2.png" alt="App Screenshot" class="ul-app-ad-ss-2">
+                                    <!-- vector -->
+                                    <img src="assets/img/arrow-shape.png" alt="" class="vector">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- vectors -->
+                    <div class="ul-app-ad-vectors">
+                        <img src="assets/img/ad-vector-1.png" alt="vector" class="vector-1">
+                        <img src="assets/img/ad-vector-2.png" alt="vector" class="vector-2">
+                        <img src="assets/img/app-ad-vector-3.png" alt="vector" class="vector-3">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- APP AD SECTION END -->
+    </main>
+
+    <!-- FOOTER SECTION START -->
+    <footer class="ul-footer">
+        <div class="ul-footer-top">
+            <div class="ul-container">
+                <div class="ul-footer-top-wrapper wow animate__fadeInUp">
+                    <div class="ul-footer-about">
+                        <a href="index.html"><img src="assets/img/kondaji-logo.png" alt="logo" style="width: 100px;"></a>
+                        <p class="ul-footer-about-txt">Experience the legacy of traditional Maharashtrian snacks crafted with authentic taste and quality ingredients.<br>Trusted since 1985.<br>Handcrafted with love in Nashik.</p>
+                        <div class="ul-footer-socials">
+                            <a href="https://www.facebook.com/share/16FFp5aGfH/?mibextid=wwXIfr"><i class="flaticon-facebook"></i></a>
+                            <a href="https://www.instagram.com/kondaji_chivda_nashik?igsh=MTd6aWVkdnR0OHByeQ=="><i class="flaticon-instagram"></i></a>
+                            <a href="https://x.com/KondajiChiwada/status/970579325752930304"><i class="flaticon-twitter"></i></a>
+                            <a href="https://www.linkedin.com/in/kondaji-chivda-437a4751/"><i class="flaticon-linkedin-big-logo"></i></a>
+                            <a href="http://www.youtube.com/@VikramWavre"><i class="flaticon-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="ul-footer-widget">
+                        <h3 class="ul-footer-widget-title">Quick Links</h3>
+
+                        <div class="ul-footer-widget-links">
+                            <a href="about.html">About Us</a>
+                            <a href="shop-locator.html">Shop</a>
+                            <a href="products.html">Products</a>
+                            <a href="blog.html">Blogs</a>
+                            <a href="contact.html">Contact Us</a>
+                        </div>
+                    </div>
+
+                    <div class="ul-footer-widget">
+                        <h3 class="ul-footer-widget-title">Our Snacks</h3>
+
+                        <div class="ul-footer-widget-links">
+                            <a href="products.html#kondaji-chivda">Kondaji Chivda</a>
+                            <a href="products.html#makhmal-chivda">Makhmal Chivda</a>
+                            <a href="products.html#maka-chivda">Maka Chivda</a>
+                            <a href="products.html#krushna-bhel">Krushna Bhel</a>
+                            <a href="products.html#jain-chivda">Jain Chivda</a>
+                            <a href="products.html#vishal-bhel">Vishal Bhel</a>
+                        </div>
+                    </div>
+
+                    <div class="ul-footer-widget ul-nwsltr-widget">
+                        <h3 class="ul-footer-widget-title">Customer Services</h3>
+                        <div class="ul-footer-widget-links">
+                            <span>Monday – Saturday : <span class="colored">8am – 8pm</span></span>
+                            <span><i class="flaticon-phone-call"></i><span class="phno"> <a href="tel:+91 9420512345">+91 9420512345</a></span></span>
+                            <span><i class="flaticon-phone-call"></i><span class="phno"> <a href="tel:+91 9422273553">+91 9422273553</a></span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- vector -->
+            <div class="ul-footer-vectors">
+                <img src="assets/img/foooter-vector.png" alt="Footer Image" class="ul-footer-vector-1">
+                <img src="assets/img/footer-vector-1.png" alt="Footer Image" class="ul-footer-vector-2">
+                <img src="assets/img/footer-vector-2.png" alt="Footer Image" class="ul-footer-vector-3">
+            </div>
+        </div>
+
+        <!-- footer bottom -->
+        <div class="ul-footer-bottom">
+            <div class="ul-container">
+                <div class="ul-footer-bottom-wrapper">
+                    <p class="copyright-txt">&copy;
+                        <script>document.write(new Date().getFullYear())</script> DAS&sup2 - ESTPL. All rights reserved
+                    </p>
+                    <div class="ul-footer-bottom-nav"><a href="#">Terms & Conditions</a> <a href="#">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- FOOTER SECTION END -->
+
+    <!-- libraries JS -->
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/splide/splide.min.js"></script>
+    <script src="assets/vendor/splide/splide-extension-auto-scroll.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/slim-select/slimselect.min.js"></script>
+    <script src="assets/vendor/animate-wow/wow.min.js"></script>
+    <script src="assets/vendor/splittype/index.min.js"></script>
+    <script src="assets/vendor/mixitup/mixitup.min.js"></script>
+    <script src="assets/vendor/fslightbox/fslightbox.js"></script>
+    <script src="assets/vendor/flatpickr/flatpickr.js"></script>
+
+    <!-- custom JS -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/tab.js"></script>
+    <script src="assets/js/countdown.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/product-page.js"></script>
+    <script src="assets/js/cart-display.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/distributors.js"></script>
+</body>
+
+</html>
